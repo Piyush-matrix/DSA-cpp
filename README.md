@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Piyush-matrix/DSA-cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Piyush-matrix/DSA-cpp/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Piyush-matrix/DSA-cpp/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Piyush-matrix/DSA-cpp/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Piyush-matrix/DSA-cpp/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2685-count-the-number-of-complete-components](https://github.com/Piyush-matrix/DSA-cpp/tree/master/2685-count-the-number-of-complete-components) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Piyush-matrix/DSA-cpp/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Two Pointers
 |  |
 | ------- |
@@ -443,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Piyush-matrix/DSA-cpp/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Interactive
 |  |
@@ -560,4 +565,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0207-course-schedule) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Piyush-matrix/DSA-cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
