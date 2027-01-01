@@ -338,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0540-single-element-in-a-sorted-array) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Piyush-matrix/DSA-cpp/tree/master/0278-first-bad-version) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Piyush-matrix/DSA-cpp/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 ## Recursion
 |  |
