@@ -1,30 +1,21 @@
 class Solution {
 public:
-    bool check(int start,vector<vector<int>>& graph,vector<int> &color){
-        queue<int> q;
-        q.push(start);
-        color[start]=0;
-        while(!q.empty()){
-            int node=q.front();
-            q.pop();
-            for(auto it:graph[node]){
-                if(color[it]==-1){
-                    color[it]=!color[node];
-                    q.push(it);
-                }
-                else if(color[it]==color[node]) {
-                    return false;
-                }
+    bool dfs(int node,vector<vector<int>>& graph,vector<int>&color,int clr){
+          color[node]=clr;
+          for(auto it:graph[node]){
+            if(color[it]==color[node]) return false;
+            if(color[it]==-1){
+                color[it]=1-color[node];
+               if(dfs(it,graph,color,color[it])==false) return false;
             }
-        } return true;
-
+          } return true;
     }
     bool isBipartite(vector<vector<int>>& graph) {
         int n=graph.size();
-        vector<int> color(n,-1);
+        vector<int>color(n,-1);
         for(int i=0;i<n;i++){
             if(color[i]==-1){
-                if(!check(i,graph,color)) return false;;
+            if(!dfs(i,graph,color,1))return false;
             }
         } return true;
         
